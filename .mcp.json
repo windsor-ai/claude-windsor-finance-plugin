@@ -2,6 +2,6 @@
   "windsor-finance": {
     "type": "http",
     "url": "https://mcp.windsor.ai/finance/",
-    "description": "Windsor.ai for Finance: Stripe, QuickBooks, PayPal, Xero, Chargebee and Braintree data and write actions"
+    "description": "Windsor.ai for Finance: QuickBooks, Xero, Stripe, PayPal, Chargebee and Braintree data and write actions"
   }
 }
