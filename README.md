@@ -1,6 +1,6 @@
 # Windsor.ai for Finance
 
-Report on payments, subscriptions and accounting from Claude through [Windsor.ai](https://windsor.ai): Stripe, QuickBooks, PayPal, Xero, Chargebee and Braintree. The plugin connects only these sources, so its skills, commands and agent stay on finance work.
+Report on payments, subscriptions and accounting from Claude through [Windsor.ai](https://windsor.ai): QuickBooks, Xero, Stripe, PayPal, Chargebee and Braintree. The plugin connects only these sources, so its skills, commands and agent stay on finance work.
 
 For ads, analytics, CRM, e-commerce and the other 350+ Windsor.ai sources, use the main [Windsor.ai plugin](https://github.com/windsor-ai/claude-windsor-ai-plugin). The main plugin also covers these sources, so install one or the other: with both, Claude sees two copies of the same tools.
 
@@ -10,7 +10,7 @@ For ads, analytics, CRM, e-commerce and the other 350+ Windsor.ai sources, use t
 - **Make changes:**
   - Stripe: create customers, and start recurring subscriptions for existing customers
   - QuickBooks Online: create transactions and accounts, import up to 30 transactions at once, update transactions, change an expense's category, void invoices, payments, sales receipts and bill payments, delete transactions
-  - PayPal, Xero, Chargebee and Braintree are read-only
+  - Xero, PayPal, Chargebee and Braintree are read-only
 
 The current write actions per tool are listed in the [Windsor.ai documentation](https://windsor.ai/documentation/mcp/write-actions/).
 
@@ -50,7 +50,7 @@ Claude loads these automatically when a request matches, or you can call them by
 |-------|------------|
 | `/finance-get-started` | Sign in, connect a payment or accounting tool, first report |
 | `/finance-insights` | Reports, rankings, comparisons and trends across finance sources |
-| `/finance-manage` | Confirmed changes in Stripe and QuickBooks |
+| `/finance-manage` | Confirmed changes in QuickBooks and Stripe |
 | `/stripe`, `/quickbooks` | Tool-specific fields and write actions |
 
 ## Agent
@@ -59,7 +59,7 @@ Claude loads these automatically when a request matches, or you can call them by
 
 ## Supported Tools
 
-Stripe · QuickBooks Online · PayPal · Xero · Chargebee · Braintree
+QuickBooks Online · Xero · Stripe · PayPal · Chargebee · Braintree
 
 ## Examples
 
